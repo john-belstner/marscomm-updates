@@ -285,3 +285,31 @@ Description: MIL-STD-110A Digital Modem Terminal
   - Constellation display for signal quality visualization
   - Support for 40+ radio transceivers
 
+Package: ms-dmt
+Architecture: amd64
+Version: 3.3.4
+Priority: optional
+Section: hamradio
+Maintainer: John Belstner <jbelstner@gmail.com>
+Installed-Size: 837
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6multimedia6 (>= 6.2.1), libqt6network6 (>= 6.1.2), libqt6serialport6 (>= 6.2.1), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 11)
+Filename: pool/main/ms-dmt_3.3.4_amd64.deb
+Size: 319088
+MD5sum: f8924e7e91873275127582e0fc1a4358
+SHA1: 21906f727e6a814c84d900775c005c092e17a6e0
+SHA256: 535fed5f7dd56bab7f94a4af30e60f01beb3d9480f01fe4551d9f08fbc1f9004
+SHA512: 28457c5dd067371b41a77e5b1fbb4c0d43bda138aab95b36e224f14b6e4141ec96864e0f05e7b9f9632fc89d9263d8df2915c258fdff30b5800bfbdd80d9f374
+Homepage: https://github.com/john-belstner/MS-DMT_v3.00_Qt6_Win_Linux
+Description: MIL-STD-110A Digital Modem Terminal
+ MS-DMT (Multi-Speed Data Modem Terminal) is a Qt6-based cross-platform
+ application for digital radio communications using MIL-STD-110A modem
+ protocols.
+ .
+ Features include:
+  - Multiple data rates: 75-4800 bps
+  - Multiple interleaving modes (Short/Long/Variable)
+  - TCP/IP control interface for external applications
+  - Serial port radio control (PTT/CAT)
+  - Constellation display for signal quality visualization
+  - Support for 40+ radio transceivers
+

@@ -1,5 +1,5 @@
 {
   "format": "marscomm-update-v1",
-  "manifest": "{\"product\":\"MS-DMT\",\"version\":\"3.3.3\",\"installerUrl\":\"https://marscomm.rgn9mars.com/msdmt/installers/MS-DMT_3.3.3_Update.exe\",\"installerSize\":4489808,\"installerSha256\":\"6a28670f66cc434ad32ab96a4d782be9bd9d0a1d4dd7067814cb12525a061dc7\",\"published\":\"2026-11-18\",\"notes\":\"The sound card list no longer closes behind repeated error boxes when the sound card is missing.\"}",
-  "signature": "EETR9P72eUgy7ONX2QPDSekdaai5zLT82n8RArtzSz7CI/1vCmtrg1+B+Lj4Nqg6RxvAZtv0p8ZGpsfYDID6DQ=="
+  "manifest": "{\"product\":\"MS-DMT\",\"version\":\"3.3.4\",\"installerUrl\":\"https://marscomm.rgn9mars.com/msdmt/installers/MS-DMT_3.3.4_Update.exe\",\"installerSize\":4491881,\"installerSha256\":\"20cd4aeb4f7ec305f806dbaf5ea75e3aa112958e28a83672a09cf477c86697c6\",\"published\":\"2026-11-28\",\"notes\":\"VOX is now a PTT choice: no serial port or CAT commands needed.\"}",
+  "signature": "KCJIjYRLaIZyx1y6xUF6fnUVyMleMQUpLqmV5p3UNOj8iD4HP1+w/8iZiNn2TkfiApg2OMR7ZLwImpIvinfvBg=="
 }
