@@ -1,5 +1,5 @@
 {
   "format": "marscomm-update-v1",
-  "manifest": "{\"product\":\"MARSComm\",\"version\":\"4.0.7\",\"installerUrl\":\"https://marscomm.rgn9mars.com/installers/MARSComm4.0.7_Update_Installer.exe\",\"installerSize\":4448212,\"installerSha256\":\"61a0a6ea3e2be689b0b9925ebf8fb694c63c7c6f4379b9fa4b5ee50b2fbe2729\",\"published\":\"2026-11-28\",\"notes\":\"One line operators see when the update is offered.\"}",
-  "signature": "fVp2CORRzYXaDVEZ/wNDcPPD7sgUUYNluIude8oFXIIEVTz3naG3J1ilCh4AdaDkpvSiZR9QXt2Y+dQ+HGleDQ=="
+  "manifest": "{\"product\":\"MARSComm\",\"version\":\"4.0.7\",\"installerUrl\":\"https://marscomm.rgn9mars.com/installers/MARSComm4.0.7_Update_Installer.exe\",\"installerSize\":4448212,\"installerSha256\":\"61a0a6ea3e2be689b0b9925ebf8fb694c63c7c6f4379b9fa4b5ee50b2fbe2729\",\"published\":\"2026-11-28\",\"notes\":\"MARSComm is now a Release version and no longer expires.\"}",
+  "signature": "0KhcUzG++xiv/6BQicbNh0bJFVQswrtaigwA/CZzApTKBAAwDMjKOMNM2pasoUjy1IcMLTBVAIKbDPAXel3yDg=="
 }
