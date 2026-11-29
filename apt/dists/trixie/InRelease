@@ -4,38 +4,38 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: trixie
 Components: main
-Date: Sun, 29 Nov 2026 01:26:15 +0000
+Date: Sun, 29 Nov 2026 01:50:47 +0000
 Label: MARSComm
 Origin: MARSComm
 Suite: trixie
 MD5Sum:
- fedd23c1f7dfab43ea9d0e8b0fa6a53a             2364 Release
- c6cba4f92d62e7d99a10f2604a3a6bf8            17645 main/binary-amd64/Packages
- 2da5d38f4755597ca255c9d8a36b8d5b             3591 main/binary-amd64/Packages.gz
+ 83398c844dbd217f028cd9c92ba26511             2364 Release
+ 53c752fb067856005d9d1594fe58cac0            18962 main/binary-amd64/Packages
+ ae0902d0816b276fa8efe0491897ec19             3779 main/binary-amd64/Packages.gz
  d9651ec142da7a93c6a2954c902c0847            11056 main/binary-arm64/Packages
  542d5b5ffb85fe7cffe305f7edbc959e             2226 main/binary-arm64/Packages.gz
 SHA1:
- 71e36547296c72b83186985e79d4327d4d26303e             2364 Release
- 61e0c948cb494ae24a5a7df451d19ea9bf0ca208            17645 main/binary-amd64/Packages
- a36da04392877c8af0d333466cb9142b421f9ee2             3591 main/binary-amd64/Packages.gz
+ c4056115c7b698d9fa7ca7ed0e482c306dde9194             2364 Release
+ 560b8f5ea9e79c39eea074afdc8259f9354a0b8f            18962 main/binary-amd64/Packages
+ d02f9b968005a5224513f355fda80aaf1b50c5e8             3779 main/binary-amd64/Packages.gz
  98979981a953516240b40fc0b43bbfc64547705a            11056 main/binary-arm64/Packages
  6902771247a33d948512e3de196ed6791cc3dca7             2226 main/binary-arm64/Packages.gz
 SHA256:
- ee25d03c1c38c15b1ed191a7677874e02c7e7f00b9081a10ba01ed090c65d983             2364 Release
- 5d82d0a9aa81a11fb8f2b279108cad3620dc8bf981e77c0b0a69e44788d4a347            17645 main/binary-amd64/Packages
- c98c5a3d98c336973cd093a011fe9dc3d39f4be54a0883f705b2d8570d1871b4             3591 main/binary-amd64/Packages.gz
+ c1345fcdde546f214e175463fd331a1a44d00fdc6149108ca94cc3fcc953501d             2364 Release
+ 9a314c2ff7c59c6dec9d3ff6f3f19f0ce609ac42860227196b867365aa5dbe26            18962 main/binary-amd64/Packages
+ 5d2513fbf895cbb1657266289298ca721ae1ec4c8497959c647dc717ec680b09             3779 main/binary-amd64/Packages.gz
  66adaa683814fe7eafaf9010d84b1463cd92bdb6e6ca219a3951495524d97795            11056 main/binary-arm64/Packages
  e3c102787f9d3eac9c9eac3819e87da44a3fe2dc87253722e1468e354138ebf4             2226 main/binary-arm64/Packages.gz
 SHA512:
- e5bf86787be1624767b826ff64f955c4c56ccf0ae091887b5b9770b0ff81cb74ad0d42ef87af8f41240ddd4b93293d2d6418b7b141d48313580230bb0ddfa009             2364 Release
- c536b7683b088daca9ee92734040cff5fe98d17fcd84edb5f0bd1afd2fb5b2fb88430dad3f9f5993fda24e6d7d024d7261a762fceefeb639ec8a9695cb96024f            17645 main/binary-amd64/Packages
- 94b2493e7b68337b0f9430d97474f7d1b74dc1760c8c8db57d999788dcf15cd58c74fb954c3be93b4512416c0ab6ab64f598c708922c6c76be6f71a6b37a08bf             3591 main/binary-amd64/Packages.gz
+ 0b453502322d5ef6b6a8b2cc70c6992a499b955c10753e67ebe8b55c32d7b377619904b1903773fe46f5ddfdb58dd8a4bf3d28040e8c621a1ed938cb66bbdd88             2364 Release
+ 00fe22d33fea51284a42984f5ccfe4b90b66d9ada032e994ddc28b03655a851ed490ce2f14585162e5c86f0a3d3cdbb87132b71d27245dbc558d3ae336ed509b            18962 main/binary-amd64/Packages
+ 2d6f112ce83bcb118b87dfe7e67f2e052d27febe1ed0f6be4c29b56c1c2d60ba337bfe40f740eddebee9b6b06b85d1e1a47194c9a96a930e1799af45cbe3ce20             3779 main/binary-amd64/Packages.gz
  f32dd80fa19f5595fa25af785823ccede5b9758cbfb07158937f8f5c2de19e2a3e1d2275eb1cd9cb9a3d4738874e3a6b9e63a9c64f152dcfe02dec9390bae86b            11056 main/binary-arm64/Packages
  0e7b36ffd2d5972a59b6a69c46d0b4a9a4285748d39bfc1631a0b6e43e505c8d7a023ae11ad4309a03ee2ed034805b849050ffa4802bbc19eaf534e7e193f724             2226 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRBd5qA18Y/FnaGQmlFmg2+ooaOCgUCawt/NwAKCRBFmg2+ooaO
-CkP4AP9BHVb3zDvNW3mMjseJAcWijD5Vt7CyBFncZ8W/lAALWwD+MrZieZwNqavt
-OIP6u4InYxGI+aVKVnt14YLT6lYNTQ4=
-=OkS8
+iHUEARYKAB0WIQRBd5qA18Y/FnaGQmlFmg2+ooaOCgUCawuE9wAKCRBFmg2+ooaO
+Clb4AP4p80jCvW/vQJRJmTfV5wrNyCD5Hprv6iXg4lmf4SEDHgEAvJjUd18TRsZ7
+8sUYPOmkeRVWkOJfJaK71ablH33+ZQ4=
+=1Ll3
 -----END PGP SIGNATURE-----
