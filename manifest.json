@@ -1,5 +1,5 @@
 {
   "format": "marscomm-update-v1",
-  "manifest": "{\"product\":\"MARSComm\",\"version\":\"4.0.6\",\"installerUrl\":\"https://marscomm.rgn9mars.com/installers/MARSComm4.0.6_Update_Installer.exe\",\"installerSize\":4455643,\"installerSha256\":\"e653c6f6a140464546e9e777c8910efa27d03b23aec6bfca524cea1e49f1312e\",\"published\":\"2026-11-18\",\"notes\":\"Update screenshot in User Guide and flush old message templates.\"}",
-  "signature": "al4e4Svt/NC6fTkGMLxUp1iZdDsjNtwS5V/rIgD5Kb96upXmiVNIj+VIJgSG4oX76NC2ZYmQLxdg6HofrQhQDA=="
+  "manifest": "{\"product\":\"MARSComm\",\"version\":\"4.0.7\",\"installerUrl\":\"https://marscomm.rgn9mars.com/installers/MARSComm4.0.7_Update_Installer.exe\",\"installerSize\":4448212,\"installerSha256\":\"61a0a6ea3e2be689b0b9925ebf8fb694c63c7c6f4379b9fa4b5ee50b2fbe2729\",\"published\":\"2026-11-28\",\"notes\":\"One line operators see when the update is offered.\"}",
+  "signature": "fVp2CORRzYXaDVEZ/wNDcPPD7sgUUYNluIude8oFXIIEVTz3naG3J1ilCh4AdaDkpvSiZR9QXt2Y+dQ+HGleDQ=="
 }
