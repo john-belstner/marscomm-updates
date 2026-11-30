@@ -223,6 +223,31 @@ Description: MARS digital message handler
  Each user's settings, databases, cipher keys and logs are kept in
  ~/.local/share/MARSComm.
 
+Package: marscomm
+Architecture: amd64
+Version: 4.1.0
+Priority: optional
+Section: hamradio
+Maintainer: John Belstner <jbelstner@gmail.com>
+Installed-Size: 2208
+Depends: libqt5sql5-sqlite, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5network5t64 (>= 5.15.1), libqt5serialport5 (>= 5.6.0), libqt5sql5t64 (>= 5.0.2), libqt5widgets5t64 (>= 5.15.1), libqt5xml5t64 (>= 5.0.2), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4)
+Filename: pool/main/marscomm_4.1.0_amd64.deb
+Size: 1178332
+MD5sum: cacb6588b4833c91a3b9d3b8d62a24e6
+SHA1: 46fe5e77726c85a12d786520640d85b055f10460
+SHA256: a3fe4411dde235ede04f35bb7d4505438546bafbdc91789fa0dc86648a191c93
+SHA512: d773141039a0e0316efe17fc2f4b95515cc33124768d859995632532224c450236f958f91641522ad0bba40a6dde80eac1cbfacd80eac40b04a569e26d9238bb
+Homepage: https://marscomm.rgn9mars.com
+Description: MARS digital message handler
+ MARSComm sends, receives and stores MARS digital messages through serial
+ and network modems, MS-DMT and the AN/PRC-160.  It builds USMTF messages from
+ the standard MessageCreator templates, handles ACP 127 and 16L addressing,
+ net strips, chat and orderwire, and encrypts traffic with the
+ NGT-compatible MSC cipher.
+ .
+ Each user's settings, databases, cipher keys and logs are kept in
+ ~/.local/share/MARSComm.
+
 Package: ms-dmt
 Architecture: amd64
 Version: 3.3.0

@@ -1,5 +1,5 @@
 {
   "format": "marscomm-update-v1",
-  "manifest": "{\"product\":\"MARSComm\",\"version\":\"4.0.8\",\"installerUrl\":\"https://marscomm.rgn9mars.com/installers/MARSComm4.0.8_Update_Installer.exe\",\"installerSize\":4395945,\"installerSha256\":\"c18f3cf3cad1e3b59aa089668bab392333fc040383a97b5f4251209f61fe99b9\",\"published\":\"2026-11-30\",\"notes\":\"Important reliability and security update. Please install it soon.\"}",
-  "signature": "An+45RGfl/S16UVWkOiGJLudWZ7XrtqmKd9JFnpcu1PPH6A+LrLtVJttIo4Ua5ofV8vw1ZU8/FfMRhvWS7y2DA=="
+  "manifest": "{\"product\":\"MARSComm\",\"version\":\"4.1.0\",\"installerUrl\":\"https://marscomm.rgn9mars.com/installers/MARSComm4.1.0_Update_Installer.exe\",\"installerSize\":4396441,\"installerSha256\":\"5498c4e69ba0efa76bbad4bd81904e9f6bfadebb8a03f6d248b360947aa3270c\",\"published\":\"2026-11-30\",\"notes\":\"Stations using NGT now receive encrypted messages from MARSComm reliably. Please install it soon.\"}",
+  "signature": "YWLtWbEf/X6GKIUiWoCYxMn6suq/1PiqLC0b/fyzgZXs4XIyFvNwGkqGd0wPSJ/8NXxm2h2CI38rWTjrupqEAg=="
 }
