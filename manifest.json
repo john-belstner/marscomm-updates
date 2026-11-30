@@ -1,5 +1,5 @@
 {
   "format": "marscomm-update-v1",
-  "manifest": "{\"product\":\"MARSComm\",\"version\":\"4.0.7\",\"installerUrl\":\"https://marscomm.rgn9mars.com/installers/MARSComm4.0.7_Update_Installer.exe\",\"installerSize\":4448212,\"installerSha256\":\"61a0a6ea3e2be689b0b9925ebf8fb694c63c7c6f4379b9fa4b5ee50b2fbe2729\",\"published\":\"2026-11-28\",\"notes\":\"MARSComm is now a Release version and no longer expires.\"}",
-  "signature": "0KhcUzG++xiv/6BQicbNh0bJFVQswrtaigwA/CZzApTKBAAwDMjKOMNM2pasoUjy1IcMLTBVAIKbDPAXel3yDg=="
+  "manifest": "{\"product\":\"MARSComm\",\"version\":\"4.0.8\",\"installerUrl\":\"https://marscomm.rgn9mars.com/installers/MARSComm4.0.8_Update_Installer.exe\",\"installerSize\":4395945,\"installerSha256\":\"c18f3cf3cad1e3b59aa089668bab392333fc040383a97b5f4251209f61fe99b9\",\"published\":\"2026-11-30\",\"notes\":\"Important reliability and security update. Please install it soon.\"}",
+  "signature": "An+45RGfl/S16UVWkOiGJLudWZ7XrtqmKd9JFnpcu1PPH6A+LrLtVJttIo4Ua5ofV8vw1ZU8/FfMRhvWS7y2DA=="
 }
