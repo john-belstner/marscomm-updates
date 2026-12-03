@@ -1,5 +1,5 @@
 {
   "format": "marscomm-update-v1",
-  "manifest": "{\"product\":\"MARSComm\",\"version\":\"4.1.0\",\"installerUrl\":\"https://marscomm.rgn9mars.com/installers/MARSComm4.1.0_Update_Installer.exe\",\"installerSize\":4396441,\"installerSha256\":\"5498c4e69ba0efa76bbad4bd81904e9f6bfadebb8a03f6d248b360947aa3270c\",\"published\":\"2026-11-30\",\"notes\":\"Stations using NGT now receive encrypted messages from MARSComm reliably. Please install it soon.\"}",
-  "signature": "YWLtWbEf/X6GKIUiWoCYxMn6suq/1PiqLC0b/fyzgZXs4XIyFvNwGkqGd0wPSJ/8NXxm2h2CI38rWTjrupqEAg=="
+  "manifest": "{\"product\":\"MARSComm\",\"version\":\"4.1.1\",\"installerUrl\":\"https://marscomm.rgn9mars.com/installers/MARSComm4.1.1_Update_Installer.exe\",\"installerSize\":4396458,\"installerSha256\":\"81eaad242b1a53875e6376a0a9325a6a5893bb449db25e7d743a21fb3d59537b\",\"published\":\"2026-12-02\",\"notes\":\"Restores messages that disappeared after being moved to the Archive or InBox. Please install it soon.\"}",
+  "signature": "iFjaG2kVZHiwbn7Hqka1KAD/hNOcT44zPoEkGH9iGlQNd+mTUqqRZRGorle2qPOflKRq8lXbi6A8d7up72OACA=="
 }
