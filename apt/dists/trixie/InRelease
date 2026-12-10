@@ -4,38 +4,38 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: trixie
 Components: main
-Date: Thu, 03 Dec 2026 04:53:27 +0000
+Date: Thu, 10 Dec 2026 20:47:53 +0000
 Label: MARSComm
 Origin: MARSComm
 Suite: trixie
 MD5Sum:
- bec111e9fee7d22ab899bf20dcc1fda3             2364 Release
- 9cb31fd676747d66ad2ab03458cd2686            24425 main/binary-amd64/Packages
- 766c5ee7808da6ae5ffbd63c9ada289b             4563 main/binary-amd64/Packages.gz
+ 9a399d65210eac764b2dad13c32fd2c3             2364 Release
+ 8924176a952db90fffc12703df1a1a6f            15202 main/binary-amd64/Packages
+ 299b2c5347b27463375c2d4320a694cb             2813 main/binary-amd64/Packages.gz
  622a0ff1a6d170abf87a118e84badc9d            15202 main/binary-arm64/Packages
  4a14a5063dfb7d447c6addfbdd5b42d6             2812 main/binary-arm64/Packages.gz
 SHA1:
- 15e7ba1d69d41a425382179c94e6d5c71bb7c5de             2364 Release
- 19d09a88dbaaa8559a0194a2179bfa0cc962f7af            24425 main/binary-amd64/Packages
- fc3333bcd163032b02e0ca74be5a6317e8590148             4563 main/binary-amd64/Packages.gz
+ e94af5d30cb801ad0921c45aced78d8fcadd78e7             2364 Release
+ 576714b9000acc6febb7187dfc67e6f4c8821edc            15202 main/binary-amd64/Packages
+ 1fd8d104c0d060756e0b3cdbe32131ff3ba83829             2813 main/binary-amd64/Packages.gz
  01347485ae7e349259a882c835a36923b4f36f37            15202 main/binary-arm64/Packages
  ef919dc180de012a7da70d2f4a35375d93053840             2812 main/binary-arm64/Packages.gz
 SHA256:
- 70bf0c443937e48cd3287d466e023009410c094803e1f857b286179f3f197f9a             2364 Release
- 4a3ab1835da26f9182a667c216405d26f0c484c657b25b6fb2385ddb1247f6c3            24425 main/binary-amd64/Packages
- a9cd9bd36ef464177e1bfb5101b5fea4b618e9149bbe6f6c6ee480a1599c2f09             4563 main/binary-amd64/Packages.gz
+ 07a62183d9147381550a36fde1ad36383a25a8c80dbcde0cf743ad31879fb319             2364 Release
+ 1860670dfbbab675f06d818a97f12468081a1e0d2d02eb10d599f11ea33e4344            15202 main/binary-amd64/Packages
+ 573328f403591663013812a04813fbe7c655c9a4c3d432303ee11a7d8c1b5d59             2813 main/binary-amd64/Packages.gz
  aaf19580312c6c47deaf7f0d843e3f8b00f4e553dafcda6fc42e4f6e73d0046b            15202 main/binary-arm64/Packages
  ebcda4fcad74cce9db792452fdc2f902a46acb8f852bc612ee5d2c8a63f27b5c             2812 main/binary-arm64/Packages.gz
 SHA512:
- bf21beb712fa5645afdfdd94fc6df0e0c8c4f0dcfab4537b40d4b25669cb155e075ded0c788eed247715fb2471edd470dec30f667ad6d92b3049783ce3bb536d             2364 Release
- 61ac339413d2d62b6bd8ef3d404f6bfc70a17fd06b20bd6aea496c2db0d12ad70ad6bc3de0b4669e7a5e83b75e1e129f4a4e8920cc40cede5c28d07d85d4d510            24425 main/binary-amd64/Packages
- 6eb64cb216fd30ea28c1751cf09bb2f8b432f7b5de8f8dbd1b90f75c2406a52809f9ef833dd98225131387b4360863184fd7dcd50590cd8ca8ff2d3150d1c59e             4563 main/binary-amd64/Packages.gz
+ 994b021fc6c7bdcaacb0a00652c49520f75dba30fd425b2c4635d677e7c57e88c8f44c507e68d986c0e4fdaa5d952cabd05f347ebdbb14cc28ef46929fc6f685             2364 Release
+ f8fbd6fd4e5f4e3ff12ab068688550ac9fb42f29949b47fe76d88f4cc785a49799606fe0344a4298a42286377d652f7db629a1b3e49b3d662f5ef4763ed71405            15202 main/binary-amd64/Packages
+ 12a24ce2e553d0c34d520017068a8aff78a02ea28ae555bd5fdc416c7d21f98eaaef1d0f4529a78c0e014f7586d7c452714699833fca651168b2fc4d5bc3efcb             2813 main/binary-amd64/Packages.gz
  7b0953af8e1bb0ebebbefb0d99ba7bc9c5da745aa4e592ccb00c175d506d7e94da2a8ecbab375d025a761ab7350e11981b0fad5a1b88dbf633f22882f54b5721            15202 main/binary-arm64/Packages
  6846b13cf010f36e84a288fe680fa9ede9cbd8291374d161aac524474be99f5de1e559707e472be615789e2df317b4c05d76395d493680e2f4ba344cd3cae8a2             2812 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRBd5qA18Y/FnaGQmlFmg2+ooaOCgUCaxD1xwAKCRBFmg2+ooaO
-Cpk5AQC4VEHfqaIpSFDw6bFKN71Ud7/ICJLAUiHnyusQeMsA+AEAvWgHn/kX/VL2
-JewB63nVmXUda3KE/QSB8Vv3NB10twI=
-=MvzU
+iHUEARYKAB0WIQRBd5qA18Y/FnaGQmlFmg2+ooaOCgUCaxsP+QAKCRBFmg2+ooaO
+CrO7AP9bEnJa5IlRRil2jBQbxgT6gcNRRb7eXx3n6V/tKN8b6wEArPLQbmHaXfea
+J/4mw2rYMSs8hkO+V/FCpQeJRII9PgI=
+=Vb/v
 -----END PGP SIGNATURE-----

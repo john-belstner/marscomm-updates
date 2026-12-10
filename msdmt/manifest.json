@@ -1,5 +1,0 @@
-{
-  "format": "marscomm-update-v1",
-  "manifest": "{\"product\":\"MS-DMT\",\"version\":\"3.3.6\",\"installerUrl\":\"https://marscomm.rgn9mars.com/msdmt/installers/MS-DMT_3.3.6_Update.exe\",\"installerSize\":4480928,\"installerSha256\":\"8b309da3ee2d471c67a944ae88969b82e78f500657d7f772e786a93107a2e5ae\",\"published\":\"2026-11-30\",\"notes\":\"Reliability and security fixes, including transmitting after Kill Tx. Please install it soon.\"}",
-  "signature": "KWt03IBG3M5tLQF1qLjBiixDdvREnr5lK0rrdn4TMuWFGC5/8OymmBUFpTR+B1mNINXT24NXJyT0Lgzl1jyvBQ=="
-}
