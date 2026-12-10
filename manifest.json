@@ -1,5 +1,5 @@
 {
   "format": "marscomm-update-v1",
-  "manifest": "{\"product\":\"MARSComm\",\"version\":\"4.1.1\",\"installerUrl\":\"https://marscomm.rgn9mars.com/installers/MARSComm4.1.1_Update_Installer.exe\",\"installerSize\":4396458,\"installerSha256\":\"81eaad242b1a53875e6376a0a9325a6a5893bb449db25e7d743a21fb3d59537b\",\"published\":\"2026-12-02\",\"notes\":\"Restores messages that disappeared after being moved to the Archive or InBox. Please install it soon.\"}",
-  "signature": "iFjaG2kVZHiwbn7Hqka1KAD/hNOcT44zPoEkGH9iGlQNd+mTUqqRZRGorle2qPOflKRq8lXbi6A8d7up72OACA=="
+  "manifest": "{\"product\":\"MARSComm\",\"version\":\"4.2.0\",\"installerUrl\":\"https://marscomm.rgn9mars.com/installers/MARSComm4.2.0_Update_Installer.exe\",\"installerSize\":4458214,\"installerSha256\":\"0f79b58be89f31dc29d97b2f17261d33f52ff20c276f5942b54f5ea79acd2a0f\",\"published\":\"2026-12-10\",\"notes\":\"Add support for MARS Data Voice Modem (MDVM)\"}",
+  "signature": "mfIEnF4+qYJ2lVGZM4uA5mCUMmRbEobLOWPoAmKyiJOlW9Hu/mVLi9N8RQDI+WHIECYUpgzuYu6PH7K/6WEPAQ=="
 }
